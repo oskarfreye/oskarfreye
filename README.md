@@ -45,3 +45,5 @@
 ---
 
 [Full portfolio](https://freye.tech/portfolio) · [TikTok](https://tiktok.com/@freyedev)
+
+[![oskarfreye's GitCity Skyline](https://gitcity.draht.dev/api/svg?u=oskarfreye)](https://gitcity.draht.dev/oskarfreye)
