@@ -1,31 +1,43 @@
 # Profile images
 
-The profile loads these files from this repository, not a remote image-generation service.
+The profile loads these files from this repository, not from a remote image service.
 
-## Neofetch header
+## Change something
 
-Edit the profile fields and colors in `scripts/render-header.py`, then run:
+`README.md` and most images are generated. Edit `profile.json`, then run:
 
 ```sh
-python3 scripts/render-header.py
+node scripts/render.mjs
 ```
 
-The script writes light and dark SVGs in desktop and mobile layouts. The main README selects a variant with `<picture>`. Keep the header's alt text in sync with its fields.
+| To change | Edit in `profile.json` |
+| :--- | :--- |
+| A pin | `left` (open source) or `right` (products). `short`, and `phone` for a long name, are used on phones. `does` is the sentence in the list under the chip, and `site` adds a website link there. |
+| A mark on the wire | `events`. A label that would touch its neighbor is left out; its dot stays. |
+| A row of the table | `specs`. `{downloads}` is filled in from `live.json`. |
 
-## Social buttons
+The script stops with an error if a text is too long for its place. Keep both sides of the chip at the same number of pins.
 
-The same `python3 scripts/render-header.py` command writes light and dark variants of the Website, X, YouTube, and Instagram buttons. Colors and typography match the Neofetch header. Each image is 136 × 56 pixels, including transparent spacing, so the four links wrap into two rows on small screens.
+## Numbers
 
-The buttons are ordinary image links, so keyboard navigation and focus styling remain GitHub-native. GitHub does not allow custom link CSS in a README; the SVGs intentionally contain no hover scripts or animation.
+`.github/workflows/refresh.yml` runs every night. `scripts/refresh.mjs` fetches the contributions and the npm downloads into `live.json`, then the images are drawn again. If a source fails, its last good number stays. To run it by hand:
 
-Brand icons in `assets/icons/` come from [Simple Icons](https://github.com/simple-icons/simple-icons), distributed under [CC0 1.0](https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md). Their paths are embedded into the generated buttons, with no remote icon requests. Brand names and marks remain the property of their respective owners.
+```sh
+GITHUB_TOKEN=$(gh auth token) node scripts/refresh.mjs && node scripts/render.mjs
+```
 
-## Project previews
+## Files
 
-`projects.webp` contains public website screenshots captured on 2026-09-22. From left to right:
+| Files | What they are |
+| :--- | :--- |
+| `bridge.webp`, `bridge-phone.webp` | Seven seconds of the live scene at https://freye.tech/portfolio/?view=3d, recorded on 2026-12-26. The end is blended into the start, and everything that does not move is frozen to keep the files small. |
+| `bridge-still.webp`, `bridge-phone-still.webp` | The first frame, for visitors who prefer reduced motion. |
+| `signal.svg`, `signal-phone.svg` | The year as one wire, with a pulse running along it. `signal.svg#still` hides the pulse, for visitors who prefer reduced motion. |
+| `pinout/dark`, `pinout/light`, `pinout/phone` | The chip, cut into one image per pin so that each pin can be a link. |
+| `type/` | Letters of [Geist](https://github.com/vercel/geist-font) and [Azeret Mono](https://github.com/displaay/azeret) as outlines, made by `scripts/extract-type.mjs`. Both fonts are under the SIL Open Font License, see `type/OFL.txt`. |
+| `projects.webp` | Website previews from the earlier profile. Not used at the moment. |
 
-- Kintura: https://kintura.xyz
-- GymGeist: https://freye.tech/gymgeist
-- The Airlock: https://theairlock.space
+## Two GitHub rules to keep
 
-Each screenshot was captured at 1440 × 1050, resized to 480 × 350, and placed side by side. The WebP is a static visual preview; the project descriptions and links remain ordinary text in the main README. It contains no private application screens or repository content.
+- Never put a width and a color scheme into the same `media` query. For visitors with a fixed dark or light theme, GitHub rewrites every source that mentions a color scheme, and the width is lost. That is why the phone images look the same in both schemes.
+- Leave no space or line break between the left and the right image of a pin row, or the chip falls apart.

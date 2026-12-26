@@ -1,0 +1,68 @@
+{
+  "login": "oskarfreye",
+  "bridge": "https://freye.tech/portfolio/?view=3d",
+  "events": [
+    { "date": "2026-02-28", "name": "draht", "note": "started", "side": "up", "phone": { "side": "up" } },
+    { "date": "2026-06-06", "when": "Jun", "name": "techbold challenge won", "note": "START Hack Vienna", "side": "up", "phone": { "name": "techbold won", "side": "down" } },
+    { "date": "2026-06-12", "name": "The Airlock", "note": "live", "side": "down", "lean": "left" },
+    { "date": "2026-07-13", "name": "Kintura", "note": "live", "side": "down", "lean": "right" },
+    { "date": "2026-08-19", "name": "xmaxx", "note": "live", "side": "up", "phone": { "side": "up" } },
+    { "date": "2026-12-18", "name": "compaction study", "note": "", "side": "up" },
+    { "date": "2026-12-23", "name": "web server in Rattle", "note": "", "side": "down", "phone": { "name": "Rattle server", "side": "down" } }
+  ],
+  "specs": [
+    {
+      "value": "[**1st** in the techbold challenge](https://freye.tech/projects/techbold-hackathon)",
+      "conditions": "START Hack Vienna 2026, with a team. Plus the ElevenLabs voice award."
+    },
+    {
+      "value": "[**87.0%** of facts kept](https://freye.tech/posts/20261218-compaction-checklist) after two compactions, up from 74.1%",
+      "conditions": "3 new sessions, blinded judge. 95% CI: +8 to +18 points."
+    },
+    {
+      "value": "[**{downloads}** draht downloads](https://www.npmjs.com/package/@draht/coding-agent)",
+      "conditions": "npm, since February 2026."
+    },
+    {
+      "value": "[**Maintainer** of rattlebell](https://github.com/rattlebell/rattlebell)",
+      "conditions": "The package manager for the Rattle language."
+    },
+    {
+      "value": "[**1** Lean 4 proof](https://lefttosolve.com/p/oeis-a284815.R1.H1) and [**2** reductions](https://github.com/lefttosolve2/open-math-agents/pull/194865) merged",
+      "conditions": "Open OEIS and Erdős problems. My agent wrote them, Lean checked them."
+    }
+  ],
+  "left": [
+    { "name": "draht", "text": "coding agent for the terminal", "short": "coding agent", "url": "https://github.com/draht-dev/draht", "site": "https://draht.dev", "does": "An AI coding agent with tests first and multi-model routing." },
+    { "name": "rattlebell", "text": "package manager for Rattle", "short": "package manager", "url": "https://github.com/rattlebell/rattlebell", "site": "https://rattlebell.com", "does": "The package manager for the Rattle language. I am one of its maintainers." },
+    { "name": "platine", "text": "typed agent graphs on your AWS", "short": "typed agent graphs", "url": "https://github.com/draht-dev/platine", "does": "Typed agent workflows, deployed into your own AWS account." },
+    { "name": "compaction-checklist", "text": "agents that remember why", "phone": "compaction", "short": "checklist for agents", "url": "https://github.com/draht-dev/compaction-checklist", "does": "Keeps decisions and their reasons when a coding agent compacts a long session." },
+    { "name": "rattle-webserver", "text": "HTTP/1.1, no undefined behavior", "short": "HTTP/1.1 server", "url": "https://github.com/draht-dev/rattle-webserver", "does": "An HTTP/1.1 server for the Rattle language, and the libraries it is made of." },
+    { "name": "techbold-autopilot", "text": "IT tickets, fixed over SSH", "phone": "techbold", "short": "IT ticket autopilot", "url": "https://github.com/draht-dev/techbold-autopilot", "does": "Solves IT support tickets over SSH, under a technician's control. Built with a team." },
+    { "name": "hex", "text": "hexagonal navigation core", "short": "hexagonal navigation", "url": "https://github.com/draht-dev/hex", "does": "Hexagonal navigation and grid math in TypeScript, for any UI." },
+    { "name": "genuiform", "text": "Flutter forms that adapt", "short": "adaptive forms", "url": "https://github.com/oskarfreye/genuiform", "site": "https://genuiform.draht.dev", "does": "Flutter forms that adapt to the answers you give." },
+    { "name": "brain.nvim", "text": "daily challenges, no autocomplete", "short": "daily challenges", "url": "https://github.com/oskarfreye/brain.nvim", "does": "Daily coding challenges inside Neovim. Keep writing some of the code yourself." },
+    { "name": "goelectrodb", "text": "DynamoDB single-table, in Go", "short": "DynamoDB, in Go", "url": "https://github.com/oskarfreye/goelectrodb", "does": "DynamoDB single-table design in Go." },
+    { "name": "BlitzKeys", "text": "multiplayer typing races in Elixir", "short": "typing races", "url": "https://github.com/oskarfreye/blitzkeys", "site": "https://blitzkeys.freye.tech", "does": "Real-time multiplayer typing races, built with Elixir and Phoenix LiveView." },
+    { "name": "GND", "text": "home, at freye.tech", "short": "freye.tech", "url": "https://freye.tech", "power": true }
+  ],
+  "right": [
+    { "name": "VCC", "text": "the year above, as a city", "short": "my year as a city", "url": "https://gitcity.draht.dev/oskarfreye", "power": true },
+    { "name": "xmaxx", "text": "publishing and growth on X", "short": "growth on X", "url": "https://xmaxx.me", "does": "Publishing, scheduling, and audience growth on X." },
+    { "name": "Kintura", "text": "motion templates for the web", "short": "motion templates", "url": "https://kintura.xyz", "does": "Motion templates for React and the web." },
+    { "name": "The Airlock", "text": "ship an app in 30 days", "short": "ship in 30 days", "url": "https://theairlock.space", "does": "A 30-day shipping challenge with public accountability." },
+    { "name": "fr3n", "text": "creator pages and communities", "short": "creator pages", "url": "https://fr3n.fan", "does": "Creator pages, communities, memberships, and digital products." },
+    { "name": "GymGeist", "text": "unlock your apps with push-ups", "short": "push-ups open apps", "url": "https://freye.tech/gymgeist", "does": "An iOS fitness coach. Unlock your apps with push-ups." },
+    { "name": "Draht Voice", "text": "AI phone agents", "short": "AI phone agents", "url": "https://voice.draht.dev", "does": "AI phone agents for trades and medical practices." },
+    { "name": "draht uni", "text": "courses from code to hardware", "short": "hands-on courses", "url": "https://uni.draht.dev", "does": "Hands-on courses from software to hardware. Each one ends in something you built." },
+    { "name": "Caramia", "text": "photos and plans for two", "short": "an app for two", "url": "https://freye.tech/caramia", "does": "Shared photos, memories, and plans for couples." },
+    { "name": "AK-1", "text": "starter kit for agents on Bedrock", "short": "agent starter kit", "url": "https://freye.tech/products/ak-1", "does": "A starter kit for AI agents on Amazon Bedrock, in Python and TypeScript." },
+    { "name": "Listening Eyes", "text": "interactive art exhibition", "short": "art exhibition", "url": "https://freye.tech/projects/listening-eyes", "does": "An interactive art exhibition with a spatial map." },
+    { "name": "Creavings", "text": "marketplace for creative workshops", "short": "creative workshops", "url": "https://freye.tech/projects/creavings", "does": "A marketplace for creative workshops and experiences." }
+  ],
+  "links": [
+    ["Portfolio", "https://freye.tech/portfolio"],
+    ["Blog", "https://freye.tech/blog"],
+    ["TikTok", "https://tiktok.com/@freyedev"]
+  ]
+}
